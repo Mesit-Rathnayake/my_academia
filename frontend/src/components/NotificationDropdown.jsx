@@ -26,8 +26,10 @@ function NotificationDropdown() {
   };
 
   useEffect(() => {
-    fetchNotifications();
-    const interval = setInterval(fetchNotifications, 60000);
+    void fetchNotifications();
+    const interval = setInterval(() => {
+      void fetchNotifications();
+    }, 60000);
     return () => clearInterval(interval);
   }, []);
 

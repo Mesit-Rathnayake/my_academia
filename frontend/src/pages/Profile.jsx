@@ -14,8 +14,8 @@ function Profile() {
   const apiBaseUrl = process.env.REACT_APP_API_URL || '';
 
   useEffect(() => {
-    fetchUserData();
-    fetchUserModules();
+    void fetchUserData();
+    void fetchUserModules();
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
@@ -64,7 +64,7 @@ function Profile() {
       if (!groups[sem]) groups[sem] = [];
       groups[sem].push(m);
     });
-    const sortedKeys = Object.keys(groups).sort();
+    const sortedKeys = Object.keys(groups).sort((a, b) => a.localeCompare(b));
     const sortedGroups = {};
     sortedKeys.forEach(k => { sortedGroups[k] = groups[k]; });
     return sortedGroups;

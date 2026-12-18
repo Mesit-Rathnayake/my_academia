@@ -30,7 +30,7 @@ function Performance() {
   const apiBaseUrl = process.env.REACT_APP_API_URL || '';
 
   useEffect(() => {
-    fetchGpaData();
+    void fetchGpaData();
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 

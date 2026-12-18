@@ -23,7 +23,7 @@ function Schedule() {
   const apiBaseUrl = process.env.REACT_APP_API_URL || '';
 
   useEffect(() => {
-    fetchData();
+    void fetchData();
     const interval = setInterval(() => {
       setExamSeries(e => [...e]);
     }, 60000);
