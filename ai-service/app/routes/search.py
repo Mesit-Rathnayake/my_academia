@@ -95,7 +95,7 @@ def semantic_search(
             module_id=request.module_id,
             question=request.question,
             top_k=request.top_k,
-            document_id=request.document_id,
+            document_ids=[request.document_id] if request.document_id else None,
         )
 
         return SemanticSearchResponse(
