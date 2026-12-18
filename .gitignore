@@ -1,0 +1,73 @@
+# Environment variables & secrets
+.env
+.env.*
+*.env
+!*.env.example
+*.pem
+*.key
+*.cert
+secrets/
+
+# Local launcher scripts & personal/scratch seed/test files
+*.bat
+backend/seed-results.js
+backend/test-gpa.js
+ai-service/list_models.py
+
+# Node dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Python / AI Service
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+env/
+venv/
+ENV/
+ai-service/.venv/
+ai-service/chroma_data/
+*.chroma
+
+# Build outputs
+build/
+dist/
+frontend/build/
+/.next/
+/out/
+
+# Database
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+postgres_data/
+
+# IDE & OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.sublime-workspace
+*.sublime-project
+
+# Uploads & logs
+uploads/
+backend/uploads/
+logs/
+*.log
+
+# Coverage & Tests
+coverage/
+.nyc_output/
